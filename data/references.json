@@ -37,6 +37,30 @@
 	},
 	{
 		"type": "article-journal",
+		"title": "Stochastic modelling of railway-induced vibrations under variable track and subsoil conditions",
+		"journal": "Soil Dynamics and Earthquake Engineering",
+		"DOI": "10.1016/j.soildyn.2026.110836",
+		"page": "110836",
+		"volume": "214",
+		"URL": "https://www.sciencedirect.com/science/article/pii/S0267726126007517",
+		"author": [
+			{
+				"family": "Zuada Coelho",
+				"given": "Bruno"
+			},
+			{
+				"family": "Noordam",
+				"given": "Aron"
+			},
+			{
+				"family": "Nuttall",
+				"given": "Jonathan"
+			}
+		],
+		"date": "2026"
+	},
+	{
+		"type": "article-journal",
 		"title": "Optimizing geotechnical in-situ site investigations using Deep Reinforcement Learning",
 		"journal": "Geodata and AI",
 		"DOI": "10.1016/j.geoai.2025.100038",
